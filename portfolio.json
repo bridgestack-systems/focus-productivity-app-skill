@@ -1,0 +1,16 @@
+{
+  "skill": "React Native",
+  "name": "focus-productivity-app-skill",
+  "title": "Focus Flow - Productivity & Task Management Mobile App",
+  "description": "A minimalist React Native mobile app for task management and focus sessions, combining Pomodoro timer functionality with clean task organization. Features distraction-free UI, productivity analytics, and seamless task flow management.",
+  "tech_stack": [
+    "React Native",
+    "TypeScript",
+    "AsyncStorage",
+    "React Navigation",
+    "Expo",
+    "React Native Paper"
+  ],
+  "built_at": "2026-03-11T16:02:19.480840",
+  "built_by": "portfolio-agent"
+}
